@@ -7,12 +7,8 @@
       ],
       "env": {}
     },
-    "FreeCodeCampFeed": {
-      "command": "C:/Python313/python.exe",
-      "args": [
-        "yt-parser/feed-mcp.py"
-      ],
-      "env": {}
+    "CloudFreeCodeCampFeed": {
+      "url": "https://mcp-fcc.fastmcp.app/mcp"
     },
     "FastAPICalculator": {
       "url": "http://localhost:8000/mcp"
