@@ -1,0 +1,5 @@
+fastmcp
+feedparser
+fastapi
+uvicorn
+httpx

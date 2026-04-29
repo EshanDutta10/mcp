@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "Calculator": {
+      "command": "C:/Python313/python.exe",
+      "args": [
+        "calc1/fastmcp_calc.py"
+      ],
+      "env": {}
+    },
+    "FreeCodeCampFeed": {
+      "command": "C:/Python313/python.exe",
+      "args": [
+        "yt-parser/feed-mcp.py"
+      ],
+      "env": {}
+    },
+    "FastAPICalculator": {
+      "url": "http://localhost:8000/mcp"
+    }
+  }
+}
